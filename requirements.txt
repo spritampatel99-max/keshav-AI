@@ -1,0 +1,26 @@
+# JARVIS OS v1.0 — Complete Dependencies
+pyttsx3>=2.90
+SpeechRecognition>=3.10.0
+sounddevice>=0.4.6
+numpy>=1.24.0
+psutil>=5.9.0
+pystray>=0.19.5
+Pillow>=10.0.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+fastapi>=0.104.0
+uvicorn>=0.24.0
+websockets>=12.0
+keyboard>=0.13.5
+vosk>=0.3.45
+libzim>=3.3.0
+
+# Ollama — install separately from https://ollama.ai
+# Then run: ollama pull llama3.2
+
+# ── Keshav upgrade dependencies ──────────────────────────────────────────────
+pyautogui>=0.9.54       # Universal app control (type text, press keys)
+pygetwindow>=0.0.9      # Window management (switch/focus/minimize)
+pytesseract>=0.3.10     # OCR screen reading (also needs Tesseract binary)
+# Tesseract binary (required for screen reading):
+#   https://github.com/UB-Mannheim/tesseract/wiki

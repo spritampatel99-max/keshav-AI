@@ -1,0 +1,34 @@
+{
+  "version": "1.0.0",
+  "user_name": "sir",
+  "wake_words": [
+    "hey jarvis",
+    "jarvis",
+    "hello jarvis",
+    "ok jarvis"
+  ],
+  "sleep_words": [
+    "goodbye jarvis",
+    "sleep jarvis",
+    "go to sleep",
+    "that will be all"
+  ],
+  "voice": {
+    "tts_rate": 160,
+    "stt_energy_threshold": 80,
+    "active_timeout_seconds": 45
+  },
+  "hud": {
+    "start_hidden": false,
+    "theme": "dark"
+  },
+  "ai": {
+    "ollama_model": "llama3.2",
+    "prefer_local": true
+  },
+  "wikipedia": {
+    "offline_enabled": true,
+    "zim_path": "data/wikipedia/"
+  },
+  "autostart": true
+}
