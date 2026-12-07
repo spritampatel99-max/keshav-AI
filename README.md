@@ -1,8 +1,11 @@
 # J.A.R.V.I.S. OS v1.0 — Complete Build
 
-All fixes + offline Wikipedia already integrated.
+A voice-first personal AI assistant for Windows: wake word (**"Hey JARVIS"**) or a clap wakes it, commands control the device and browser, conversation is remembered in a persistent SQLite memory, and an Iron Man-style HUD runs on top. All fixes plus an optional fully-offline Wikipedia are already integrated.
+
+> Part of a family of JARVIS builds — see also the modular desktop [J.A.R.V.I.S-AI](https://github.com/spritampatel99-max/J.A.R.V.I.S-AI) and the Android [JARVIS-AI-MOBILE](https://github.com/spritampatel99-max/JARVIS-AI-MOBILE).
 
 ## Quick Start
+
 ```
 1. SETUP.bat            install all packages
 2. START_VISIBLE.bat    first run (see console)
@@ -11,6 +14,7 @@ All fixes + offline Wikipedia already integrated.
 ```
 
 ## Optional: Full Offline Wikipedia (~55GB)
+
 ```
 1. pip install libzim
 2. DOWNLOAD_WIKIPEDIA.bat
@@ -19,6 +23,7 @@ All fixes + offline Wikipedia already integrated.
 ```
 
 ## Files
+
 - `jarvis_core.py` — main brain, all fixes + Wikipedia already wired in
 - `speech/` — voice engine (sounddevice, no PyAudio) + wake word (voice+clap)
 - `agents/` — device control + browser
@@ -29,7 +34,18 @@ All fixes + offline Wikipedia already integrated.
 - `security/` — permission manager
 
 ## Stop / Start
+
 - `START.bat` — silent background
 - `START_VISIBLE.bat` — debug with console
 - `STOP_JARVIS.bat` — stop background process
 - `VERIFY.bat` — check everything works
+
+## Requirements
+
+- Windows
+- Python dependencies installed by `SETUP.bat` (see `requirements.txt`)
+- Optional: [Ollama](https://ollama.com) for local AI, `libzim` + a Wikipedia `.zim` dump for fully-offline knowledge
+
+## License
+
+Released under the [MIT License](LICENSE).
