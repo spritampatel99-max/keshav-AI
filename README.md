@@ -2,7 +2,13 @@
 
 A voice-first personal AI assistant for Windows: wake word (**"Hey JARVIS"**) or a clap wakes it, commands control the device and browser, conversation is remembered in a persistent SQLite memory, and an Iron Man-style HUD runs on top. All fixes plus an optional fully-offline Wikipedia are already integrated.
 
-> Part of a family of JARVIS builds — see also the modular desktop [J.A.R.V.I.S-AI](https://github.com/spritampatel99-max/J.A.R.V.I.S-AI) and the Android [JARVIS-AI-MOBILE](https://github.com/spritampatel99-max/JARVIS-AI-MOBILE).
+> Part of a family of JARVIS builds — see also the modular desktop [jarvis-ai](https://github.com/spritampatel99-max/jarvis-ai) and the Android [JARVIS-AI-MOBILE](https://github.com/spritampatel99-max/JARVIS-AI-MOBILE).
+
+| JARVIS build | Platform | Stack | Pick this one for |
+|---|---|---|---|
+| **keshav-AI (this repo)** | Windows desktop | Python · SQLite · HUD | Wake-word/clap activation, offline Wikipedia, Iron-Man HUD |
+| [jarvis-ai](https://github.com/spritampatel99-max/jarvis-ai) | Windows desktop | Python · Ollama + cloud fallback | Planner/executor agents, desktop automation |
+| [JARVIS-AI-MOBILE](https://github.com/spritampatel99-max/JARVIS-AI-MOBILE) | Android 11+ | Kotlin · Jetpack Compose | On-phone assistant, routines, screen tools |
 
 ## Quick Start
 
